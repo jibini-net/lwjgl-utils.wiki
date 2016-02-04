@@ -1,1 +1,3 @@
 This is the documentation for this library's LWJGL utilities.  Here you will find tutorials and guides on how to get started with this library for your applications.  Also, a few more advanced tutorials for possible applications of these utilities.  As always, look around and have fun!
+
+Firstly, if you're planning to use this library, you will have to set it up with your IDE.  If you are using eclipse, you can follow [this tutorial](https://github.com/Jibini-Media/LWJGL-Utils/wiki/Setting-Up) for easy instructions on how to do that.  Tutorials for other IDEs can be found elsewhere.
