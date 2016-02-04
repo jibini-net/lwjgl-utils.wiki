@@ -1,0 +1,1 @@
+This is the documentation for this library's LWJGL utilities.  Here you will find tutorials and guides on how to get started with this library for your applications.  Also, a few more advanced tutorials for possible applications of these utilities.  As always, look around and have fun!
